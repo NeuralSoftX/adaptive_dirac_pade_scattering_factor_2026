@@ -1,6 +1,6 @@
 {
   "coefficient_file": "coefficients.h5",
-  "coefficient_sha256": "4d623613d3fe475211d1b78b7965d9604bb8748f9fcfe74700d0ffe3b345cc78",
+  "coefficient_sha256": "3131003d948352027fcd52851337d90a17674e13eb8a574d2d42d99ea2a3bc73",
   "delivery_precision": "float32",
   "method": {
     "finite_relative_tolerance": 1e-12,

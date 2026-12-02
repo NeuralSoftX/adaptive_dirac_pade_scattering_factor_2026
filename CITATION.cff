@@ -19,7 +19,7 @@ repository-code: "https://github.com/NeuralSoftX/adaptive_dirac_pade_scattering_
 license: "Apache-2.0"
 preferred-citation:
   type: article
-  title: "Updated all-electron Dirac–Fock densities and an element-adaptive parameterisation of scattering factors and potentials for neutral atoms"
+  title: "Updated relativistic Dirac–Fock densities and an element-adaptive parameterisation of X-ray and electron scattering factors and potentials for neutral atoms"
   authors:
     - family-names: "Lobato"
       given-names: "Ivan"
@@ -36,4 +36,4 @@ preferred-citation:
   year: 2026
   journal: "Acta Crystallographica Section A"
   url: "https://arxiv.org/abs/2608.14934v1"
-  notes: "Submitted to Acta Crystallographica Section A; public preprint arXiv:2608.14934v1. Journal acceptance is not established."
+  notes: "Accepted for publication in Acta Crystallographica Section A (2 December 2026, IUCr reference TW5019). The url is the preprint of the initial submission, arXiv:2608.14934v1, under its earlier title."

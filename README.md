@@ -20,15 +20,16 @@ Dirac–Fock densities computed with `atomx`.
 ![Precision](https://img.shields.io/badge/precision-float32-orange)
 [![Paper](https://img.shields.io/badge/arXiv-2608.14934-b31b1b)](https://arxiv.org/abs/2608.14934v1)
 
-> I. Lobato, Z. Zhang, S. Van Aert and A. I. Kirkland, manuscript submitted to
+> I. Lobato, Z. Zhang, S. Van Aert and A. I. Kirkland, accepted for publication in
 > *Acta Crystallographica Section A* (2026).
 
 ### Publication status
 
-This repository accompanies the manuscript submitted to *Acta Crystallographica
-Section A* on 14 August 2026 (IUCr reference `TW5019`). The public preprint is
+This repository accompanies the article accepted for publication in *Acta
+Crystallographica Section A* on 2 December 2026 (IUCr reference `TW5019`). The
+public preprint of the initial submission, under its earlier title, is
 [arXiv:2608.14934v1](https://arxiv.org/abs/2608.14934v1), submitted on 14 August
-2026. Journal acceptance is not established.
+2026.
 
 <p align="center">
   <img src="figures/fit_vs_reference.png" width="760"
@@ -472,10 +473,11 @@ reviews remain outside this public package.
 
 ### Citation
 
-> I. Lobato, Z. Zhang, S. Van Aert and A. I. Kirkland, "Updated all-electron Dirac–Fock densities and an
-> element-adaptive parameterisation of scattering factors and potentials for
-> neutral atoms", manuscript submitted to *Acta Crystallographica A*
-> (2026).
+> I. Lobato, Z. Zhang, S. Van Aert and A. I. Kirkland, "Updated relativistic Dirac–Fock densities and an
+> element-adaptive parameterisation of X-ray and electron scattering factors and
+> potentials for neutral atoms", accepted for publication in *Acta
+> Crystallographica Section A* (2026).
 
-See [`CITATION.cff`](CITATION.cff). Please also acknowledge the unpublished
-`atomx` Dirac–Fock reference-data source described in the manuscript.
+See [`CITATION.cff`](CITATION.cff). Please also acknowledge the
+`atomx` code that computed the Dirac–Fock reference data
+([doi:10.5281/zenodo.23277912](https://doi.org/10.5281/zenodo.23277912)).
